@@ -1,0 +1,14 @@
+### Links
+- https://www.grymoire.com/Unix/Sed.html#uh-0
+- https://www.google.com/search?client=safari&rls=en&q=sed+referece&ie=UTF-8&oe=UTF-8
+
+
+
+### Basic usage
+
+
+*Replace / substitute command *
+
+Syntax : `sed s/pattern/replacement/
+
+Example `sed s/day/night/` or `sed s:day:night:
