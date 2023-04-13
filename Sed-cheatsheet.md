@@ -11,4 +11,4 @@
 
 Syntax : `sed s/pattern/replacement/
 
-Example `sed s/day/night/` or `sed s:day:night:
+Example `sed s/day/night/` or `sed s:day:night:`
