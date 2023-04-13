@@ -12,3 +12,7 @@
 Syntax : `sed s/pattern/replacement/
 
 Example `sed s/day/night/` or `sed s:day:night:`
+
+**& to refer the matched string**
+
+Eg : `sed 's:app:(&):'` : replace `app` with (app)
