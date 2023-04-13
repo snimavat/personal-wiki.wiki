@@ -7,7 +7,7 @@
 ### Basic usage
 
 
-*Replace / substitute command *
+*Replace / substitute command*
 
 Syntax : `sed s/pattern/replacement/
 
